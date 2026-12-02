@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:42:19.542Z",
+ "updated": "2026-12-02T07:01:25.713Z",
  "cards": [
   {
    "id": 100089,
@@ -505,7 +505,40 @@
    "owner": "US",
    "launch": "2026-11-29",
    "added": "2026-11-30",
-   "art": "modern-satellite"
+   "art": null
+  },
+  {
+   "id": 22101,
+   "name": "ARIANE 3 DEB",
+   "tier": "legendary",
+   "type": "debris",
+   "kind": "DEB",
+   "owner": "FR",
+   "launch": "1988-07-21",
+   "added": "2026-12-02",
+   "art": null
+  },
+  {
+   "id": 40181,
+   "name": "CZ-3B DEB",
+   "tier": "rare",
+   "type": "debris",
+   "kind": "DEB",
+   "owner": "PRC",
+   "launch": "2011-12-19",
+   "added": "2026-12-02",
+   "art": null
+  },
+  {
+   "id": 40195,
+   "name": "CZ-3C DEB",
+   "tier": "rare",
+   "type": "debris",
+   "kind": "DEB",
+   "owner": "PRC",
+   "launch": "2012-02-24",
+   "added": "2026-12-02",
+   "art": null
   }
  ],
  "backlog": {
