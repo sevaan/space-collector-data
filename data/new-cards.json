@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:01:25.713Z",
+ "updated": "2026-12-03T11:43:10.566Z",
  "cards": [
   {
    "id": 100089,
@@ -539,6 +539,39 @@
    "launch": "2012-02-24",
    "added": "2026-12-02",
    "art": null
+  },
+  {
+   "id": 60488,
+   "name": "FLOCK 4BE-31",
+   "tier": "legendary",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "US",
+   "launch": "2024-08-16",
+   "added": "2026-12-03",
+   "art": null
+  },
+  {
+   "id": 101554,
+   "name": "LIJIAN-1 R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "PRC",
+   "launch": "2026-12-01",
+   "added": "2026-12-03",
+   "art": null
+  },
+  {
+   "id": 101557,
+   "name": "HAIDIAN-1",
+   "tier": "epic",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "PRC",
+   "launch": "2026-12-02",
+   "added": "2026-12-03",
+   "art": "modern-satellite"
   }
  ],
  "backlog": {
