@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:43:10.566Z",
+ "updated": "2026-12-04T18:05:50.324Z",
  "cards": [
   {
    "id": 100089,
@@ -571,6 +571,28 @@
    "owner": "PRC",
    "launch": "2026-12-02",
    "added": "2026-12-03",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 60486,
+   "name": "FLOCK 4BE-36",
+   "tier": "legendary",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "US",
+   "launch": "2024-08-16",
+   "added": "2026-12-04",
+   "art": null
+  },
+  {
+   "id": 101575,
+   "name": "SZ-23 MODULE",
+   "tier": "epic",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "PRC",
+   "launch": "2026-05-24",
+   "added": "2026-12-04",
    "art": "modern-satellite"
   }
  ],
