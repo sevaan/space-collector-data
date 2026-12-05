@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:05:50.324Z",
+ "updated": "2026-12-05T18:07:35.840Z",
  "cards": [
   {
    "id": 100089,
@@ -593,6 +593,28 @@
    "owner": "PRC",
    "launch": "2026-05-24",
    "added": "2026-12-04",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 68631,
+   "name": "MINOTAUR 4 R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "US",
+   "launch": "2026-04-07",
+   "added": "2026-12-05",
+   "art": null
+  },
+  {
+   "id": 101138,
+   "name": "W-SERIES 7",
+   "tier": "epic",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "US",
+   "launch": "2026-10-20",
+   "added": "2026-12-05",
    "art": "modern-satellite"
   }
  ],
