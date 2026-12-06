@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:07:35.840Z",
+ "updated": "2026-12-06T17:58:45.078Z",
  "cards": [
   {
    "id": 100089,
@@ -615,7 +615,7 @@
    "owner": "US",
    "launch": "2026-10-20",
    "added": "2026-12-05",
-   "art": "modern-satellite"
+   "art": null
   }
  ],
  "backlog": {
