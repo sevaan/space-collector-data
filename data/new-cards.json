@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:11:47.377Z",
+ "updated": "2026-12-11T02:43:20.900Z",
  "cards": [
   {
    "id": 100089,
@@ -802,6 +802,28 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
+   "art": null
+  },
+  {
+   "id": 100081,
+   "name": "AAGAMAN OBJECT B",
+   "tier": "legendary",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "IND",
+   "launch": "2026-07-18",
+   "added": "2026-12-11",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 101643,
+   "name": "CZ-4B R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "PRC",
+   "launch": "2026-12-09",
+   "added": "2026-12-11",
    "art": null
   }
  ],
