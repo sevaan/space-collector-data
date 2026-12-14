@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:16:07.755Z",
+ "updated": "2026-12-14T01:03:57.763Z",
  "cards": [
   {
    "id": 100089,
@@ -879,6 +879,17 @@
    "owner": "CIS",
    "launch": "2026-12-11",
    "added": "2026-12-13",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 64888,
+   "name": "OBJECT N",
+   "tier": "legendary",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "TBD",
+   "launch": "2025-07-25",
+   "added": "2026-12-14",
    "art": "modern-satellite"
   }
  ],
