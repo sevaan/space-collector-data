@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:03:57.763Z",
+ "updated": "2026-12-15T06:47:27.409Z",
  "cards": [
   {
    "id": 100089,
@@ -891,6 +891,50 @@
    "launch": "2025-07-25",
    "added": "2026-12-14",
    "art": "modern-satellite"
+  },
+  {
+   "id": 101671,
+   "name": "GUOWANG 31 OBJECT D",
+   "tier": "epic",
+   "type": "satellite",
+   "kind": "PAY",
+   "owner": "PRC",
+   "launch": "2026-12-14",
+   "added": "2026-12-15",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 101677,
+   "name": "CZ-12 R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "PRC",
+   "launch": "2026-12-14",
+   "added": "2026-12-15",
+   "art": null
+  },
+  {
+   "id": 101679,
+   "name": "ELECTRON R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "US",
+   "launch": "2026-12-14",
+   "added": "2026-12-15",
+   "art": null
+  },
+  {
+   "id": 101680,
+   "name": "ELECTRON KICK STAGE R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "US",
+   "launch": "2026-12-14",
+   "added": "2026-12-15",
+   "art": null
   }
  ],
  "backlog": {
