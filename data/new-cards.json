@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:53:03.534Z",
+ "updated": "2026-12-18T15:50:49.268Z",
  "cards": [
   {
    "id": 100089,
@@ -960,11 +960,11 @@
   }
  ],
  "backlog": {
-  "total": 82,
+  "total": 80,
   "byKey": {
    "early-satellite": 1,
    "classic-satellite": 14,
-   "modern-satellite": 64,
+   "modern-satellite": 62,
    "rocket-stage": 3
   },
   "top": [
@@ -1032,15 +1032,6 @@
     "art": "modern-satellite"
    },
    {
-    "id": 55041,
-    "name": "SKYKRAFT-1",
-    "tier": "epic",
-    "type": "satellite",
-    "owner": "AUS",
-    "launch": "2023-01-03",
-    "art": "modern-satellite"
-   },
-   {
     "id": 55135,
     "name": "OBJECT C",
     "tier": "epic",
@@ -1092,15 +1083,6 @@
     "type": "satellite",
     "owner": "CIS",
     "launch": "2024-02-09",
-    "art": "modern-satellite"
-   },
-   {
-    "id": 60745,
-    "name": "OBJECT A",
-    "tier": "epic",
-    "type": "satellite",
-    "owner": "PRC",
-    "launch": "2024-08-29",
     "art": "modern-satellite"
    },
    {
@@ -1187,6 +1169,24 @@
    {
     "id": 65268,
     "name": "COSMOS 2592",
+    "tier": "epic",
+    "type": "satellite",
+    "owner": "CIS",
+    "launch": "2025-08-21",
+    "art": "modern-satellite"
+   },
+   {
+    "id": 65269,
+    "name": "COSMOS 2593",
+    "tier": "epic",
+    "type": "satellite",
+    "owner": "CIS",
+    "launch": "2025-08-21",
+    "art": "modern-satellite"
+   },
+   {
+    "id": 65270,
+    "name": "COSMOS 2594",
     "tier": "epic",
     "type": "satellite",
     "owner": "CIS",
