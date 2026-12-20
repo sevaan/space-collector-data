@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:03:23.499Z",
+ "updated": "2026-12-20T15:20:18.563Z",
  "cards": [
   {
    "id": 100089,
@@ -626,7 +626,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101559,
@@ -637,7 +637,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101560,
@@ -648,7 +648,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101561,
@@ -659,7 +659,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101562,
@@ -670,7 +670,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101563,
@@ -681,7 +681,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101564,
@@ -692,7 +692,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101565,
@@ -703,7 +703,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101566,
@@ -714,7 +714,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101567,
@@ -725,7 +725,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101568,
@@ -736,7 +736,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101569,
@@ -747,7 +747,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101570,
@@ -758,7 +758,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101571,
@@ -769,7 +769,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101572,
@@ -780,7 +780,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101573,
@@ -791,7 +791,7 @@
    "owner": "CIS",
    "launch": "2026-12-03",
    "added": "2026-12-10",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101574,
@@ -956,6 +956,17 @@
    "owner": "PRC",
    "launch": "2026-12-16",
    "added": "2026-12-17",
+   "art": null
+  },
+  {
+   "id": 101716,
+   "name": "CZ-6A R/B",
+   "tier": "common",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "PRC",
+   "launch": "2026-12-18",
+   "added": "2026-12-20",
    "art": null
   }
  ],
