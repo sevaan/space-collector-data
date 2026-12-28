@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:21:10.042Z",
+ "updated": "2026-12-28T20:08:22.075Z",
  "cards": [
   {
    "id": 100089,
@@ -593,7 +593,7 @@
    "owner": "PRC",
    "launch": "2026-05-24",
    "added": "2026-12-04",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 68631,
@@ -1011,6 +1011,17 @@
    "owner": "PRC",
    "launch": "2026-12-26",
    "added": "2026-12-27",
+   "art": null
+  },
+  {
+   "id": 101785,
+   "name": "FREGAT R/B",
+   "tier": "uncommon",
+   "type": "rocket-body",
+   "kind": "R/B",
+   "owner": "CIS",
+   "launch": "2026-12-26",
+   "added": "2026-12-28",
    "art": null
   }
  ],
