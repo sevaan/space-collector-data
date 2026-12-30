@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-29T17:22:11.827Z",
+ "updated": "2026-12-30T20:13:02.291Z",
  "cards": [
-  {
-   "id": 100089,
-   "name": "RASSVET-3 23",
-   "tier": "epic",
-   "type": "satellite",
-   "kind": "PAY",
-   "owner": "CIS",
-   "launch": "2026-07-19",
-   "added": "2026-10-30",
-   "art": null
-  },
   {
    "id": 101228,
    "name": "NVS-03 (IRNSS-1L)",
@@ -1044,7 +1033,7 @@
    "owner": "US",
    "launch": "2026-12-27",
    "added": "2026-12-29",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101833,
@@ -1078,6 +1067,17 @@
    "launch": "2026-12-28",
    "added": "2026-12-29",
    "art": "rocket-stage"
+  },
+  {
+   "id": 40203,
+   "name": "CZ-3C DEB",
+   "tier": "rare",
+   "type": "debris",
+   "kind": "DEB",
+   "owner": "PRC",
+   "launch": "2012-02-24",
+   "added": "2026-12-30",
+   "art": null
   }
  ],
  "backlog": {
