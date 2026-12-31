@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-30T20:13:02.291Z",
+ "updated": "2026-12-31T17:19:08.841Z",
  "cards": [
-  {
-   "id": 101228,
-   "name": "NVS-03 (IRNSS-1L)",
-   "tier": "legendary",
-   "type": "satellite",
-   "kind": "PAY",
-   "owner": "IND",
-   "launch": "2026-10-30",
-   "added": "2026-10-31",
-   "art": null
-  },
-  {
-   "id": 101229,
-   "name": "GSLV R/B",
-   "tier": "uncommon",
-   "type": "rocket-body",
-   "kind": "R/B",
-   "owner": "IND",
-   "launch": "2026-10-30",
-   "added": "2026-10-31",
-   "art": null
-  },
   {
    "id": 12086,
    "name": "SL-6 R/B(2)",
@@ -1078,6 +1056,39 @@
    "launch": "2012-02-24",
    "added": "2026-12-30",
    "art": null
+  },
+  {
+   "id": 69475,
+   "name": "OBJECT B",
+   "tier": "legendary",
+   "type": "satellite",
+   "kind": "UNK",
+   "owner": "TBD",
+   "launch": "2026-06-11",
+   "added": "2026-12-31",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 101847,
+   "name": "OBJECT B",
+   "tier": "epic",
+   "type": "satellite",
+   "kind": "UNK",
+   "owner": "PRC",
+   "launch": "2026-12-02",
+   "added": "2026-12-31",
+   "art": "modern-satellite"
+  },
+  {
+   "id": 101848,
+   "name": "OBJECT C",
+   "tier": "rare",
+   "type": "satellite",
+   "kind": "UNK",
+   "owner": "PRC",
+   "launch": "2026-12-02",
+   "added": "2026-12-31",
+   "art": "modern-satellite"
   }
  ],
  "backlog": {
