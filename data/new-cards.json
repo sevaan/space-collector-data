@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:19:08.841Z",
+ "updated": "2027-01-01T18:13:15.068Z",
  "cards": [
   {
    "id": 12086,
@@ -1066,7 +1066,7 @@
    "owner": "TBD",
    "launch": "2026-06-11",
    "added": "2026-12-31",
-   "art": "modern-satellite"
+   "art": null
   },
   {
    "id": 101847,
@@ -1088,7 +1088,7 @@
    "owner": "PRC",
    "launch": "2026-12-02",
    "added": "2026-12-31",
-   "art": "modern-satellite"
+   "art": null
   }
  ],
  "backlog": {
